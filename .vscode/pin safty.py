@@ -34,7 +34,7 @@ my_account.__pin = "9999"
 print("Tried changing PIN directly from outside.")
 
 my_account.check_pin("9999")
-my_account.check_pin("1234")
+my_account.check_pin("123456")
 
 my_account.set_pin("9999")
 
